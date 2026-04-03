@@ -110,8 +110,8 @@ Tests session interruption and data persistence.
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/ai-interview-stress-testing.git
-cd ai-interview-stress-testing
+git clone https://github.com/AleezaMajid/AI_Interview_Ass_Stress_Testing.git
+cd AI_Interview_Ass_Stress_Testing
 ```
 
 ### 2️⃣ Install Dependencies
