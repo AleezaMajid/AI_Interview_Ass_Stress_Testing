@@ -1,0 +1,123 @@
+# 📄 FINAL REPORT
+
+## AI Interview & Assessment System
+
+---
+
+## **1. Introduction**
+
+The AI Interview & Assessment System is designed to evaluate candidate responses using AI-based scoring mechanisms. This project focuses on testing the system’s functionality, reliability, and performance under different conditions, including normal usage and failure scenarios.
+
+The objective of this report is to present the findings from functional testing, stress testing, and failure injection performed on key modules of the system.
+
+---
+
+## **2. Testing Overview**
+
+Testing was conducted on the following core modules:
+
+* Main Application (`app/main.py`)
+* Flow Controller (`test_flow_controller.py`)
+* Session Module (`test_session.py`)
+
+### **Types of Testing Performed**
+
+* Functional Testing
+* Stress Testing
+* Failure Injection
+* Negative Testing
+
+---
+
+## **3. Test Execution Summary**
+
+| Module          | Test Scenario            | Result              | Status |
+| --------------- | ------------------------ | ------------------- | ------ |
+| Main App        | Random input scoring     | Score generated (6) | Pass   |
+| Main App        | Meaningful input scoring | Score generated (8) | Pass   |
+| Flow Controller | API timeout simulation   | Timeout handled     | Pass   |
+| Flow Controller | API crash simulation     | Crash simulated     | Pass   |
+| Session Module  | Session interruption     | Data lost           | Fail   |
+
+---
+
+## **4. Key Findings**
+
+### ✅ **System Strengths**
+
+* Successfully processes user input and generates scores
+* Handles API failure simulations without complete system crash
+* Flow controller supports stress testing scenarios
+* Core functionality works under normal conditions
+
+---
+
+### ⚠️ **System Weaknesses**
+
+#### **1. Session Data Loss**
+
+* Session interruption leads to complete loss of user data
+* Needs recovery and persistence mechanism
+
+#### **2. API Instability**
+
+* API shows timeout and crash under repeated stress
+* Requires better error handling and retry logic
+
+#### **3. Lack of Input Validation**
+
+* Random or meaningless input still receives valid scores
+* Affects accuracy of evaluation system
+
+#### **4. Poor Error Handling**
+
+* Errors are displayed but not handled gracefully
+* No proper fallback mechanisms
+
+---
+
+## **5. Challenges Faced**
+
+* API crash during stress testing
+* Session interruption causing data loss
+* Difficulty in simulating real-world failure scenarios
+
+---
+
+## **6. Recommendations**
+
+* Implement **auto-save and session recovery**
+* Add **retry mechanisms for API calls**
+* Improve **input validation using NLP techniques**
+* Introduce **centralized error handling system**
+* Apply **rate limiting and load balancing**
+
+---
+
+## **7. Conclusion**
+
+The AI Interview & Assessment System performs efficiently under normal conditions and demonstrates the ability to handle basic failure scenarios. However, it lacks robustness in handling session interruptions and maintaining stability under high load conditions.
+
+The testing process helped identify critical areas for improvement, particularly in session management, API reliability, and error handling. Addressing these issues will significantly enhance the overall performance, reliability, and user experience of the system.
+
+---
+
+## **8. Future Scope**
+
+* Integration of advanced AI models for better evaluation
+* Implementation of secure session management
+* Enhanced proctoring and monitoring system
+* Scalability improvements for real-world deployment
+
+---
+
+## **9. References**
+
+* Gemini API Documentation
+* OWASP Testing Guide
+* REST API Testing Resources
+* MDN Web Docs
+
+---
+
+## ✅ **Final Status: Project Tested Successfully with Identified Improvements Required**
